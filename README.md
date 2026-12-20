@@ -10,6 +10,7 @@ Desarrollo aplicaciones de escritorio (**WPF / MVVM**), APIs en **ASP.NET Core**
 [![C%23](https://img.shields.io/badge/C%23-239120?style=for-the-badge&logoColor=white)](https://learn.microsoft.com/dotnet/csharp/)
 [![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)](https://www.docker.com/)
 [![Aguara POS](https://img.shields.io/github/v/release/adrianbeep/aguara-pos-releases?label=Aguara%20POS&color=F05032)](https://github.com/adrianbeep/aguara-pos-releases/releases/latest)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-naumadrian-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/naumadrian/)
 
 ---
 
