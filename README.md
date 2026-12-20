@@ -56,7 +56,7 @@ Desarrollo aplicaciones de escritorio (**WPF / MVVM**), APIs en **ASP.NET Core**
 - **Bases de datos:** SQLite (arquitectura local-first), PostgreSQL, MySQL / MariaDB.
 - **Testing & CI/CD:** xUnit, FluentAssertions, GitHub Actions (build, tests y publicación), Docker y NuGet.
 
-**Formación:** Analista en Sistemas (egreso marzo 2027).
+**Formación:** Analista de Sistemas (egreso diciembre 2027).
 
 ---
 
